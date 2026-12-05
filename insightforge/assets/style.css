@@ -1,0 +1,21 @@
+/* InsightForge SaaS Theme */
+.stApp {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+section[data-testid="stSidebar"] {
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+
+section[data-testid="stSidebar"] * {
+  color: #e2e8f0;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "InsightForge – Smart Data Visualization & Analytics Platform",
+  "description": "An intelligent data visualization and exploratory analytics platform that turns raw CSV datasets into statistical insights, interactive charts, and executive reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
